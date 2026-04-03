@@ -1,0 +1,61 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+}
+
+a {
+  color: inherit;
+}
+
+/* Responsive layout overrides */
+.app-shell {
+  width: 100%;
+}
+
+@media (max-width: 900px) {
+  .app-shell {
+    padding: 12px !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .app-shell {
+    padding: 10px !important;
+  }
+
+  .app-header {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+
+  .app-chat-card {
+    height: calc(100vh - 170px) !important;
+    min-height: 560px !important;
+  }
+
+  .app-composer-row {
+    flex-direction: column !important;
+  }
+
+  .app-composer-row input {
+    width: 100% !important;
+  }
+
+  .app-composer-row button {
+    width: 100% !important;
+  }
+
+  .app-bubble {
+    max-width: 92% !important;
+  }
+}
